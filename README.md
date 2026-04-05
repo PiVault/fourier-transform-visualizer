@@ -24,5 +24,3 @@ python analysis/fourier_visualizer.py
 ## Dependencies
 - numpy
 - matplotlib
-
-EOF
